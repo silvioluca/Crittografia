@@ -1,0 +1,154 @@
+/* Struttura comune in alto, un aspetto per epoca in basso. */
+:root{color-scheme:light;--corpo:"Alegreya Sans","Gill Sans",Calibri,sans-serif;--mono:"IBM Plex Mono",Consolas,monospace}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:50px;-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:#16130f;font:clamp(18px,.55vw + 14px,24px)/1.5 var(--corpo);overflow-x:clip}
+a{color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+h1,h2,p{margin:0}
+h1,h2{line-height:1.05;text-wrap:balance}
+
+header{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:20px 5vw;align-items:end;padding:clamp(20px,3vw,44px) max(4vw,16px) clamp(18px,2.2vw,32px)}
+h1{font:800 clamp(36px,4.6vw,76px)/1 Alegreya,Georgia,serif}
+header p{margin-top:12px;max-width:46ch}
+#modulo label{display:block;font-weight:700}
+#modulo div{display:flex;margin-top:6px;border:3px solid #16130f}
+#modulo input{flex:1;font:inherit;font-weight:500;padding:9px 14px;border:0;background:#fff;color:#16130f;min-height:50px;border-radius:0}
+#modulo button{font:inherit;font-weight:700;border:0;border-radius:0;background:#16130f;color:#fff;padding:0 20px;cursor:pointer}
+#modulo input:focus-visible{outline-offset:-3px}
+#modulo small{display:block;margin-top:6px;font-size:.84em}
+
+#manifesto{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));list-style:none;margin:0;padding:0;height:clamp(430px,62vh,820px)}
+#manifesto li{background:var(--bg);color:var(--ink);overflow:hidden}
+#manifesto a{position:relative;display:flex;flex-direction:column;height:100%;padding:14px 10px 16px;text-decoration:none}
+#manifesto a:focus-visible{outline-offset:-5px}
+#manifesto time{font-weight:700;order:0}
+#manifesto b{order:3;font:var(--tit);font-size:clamp(17px,1.55vw,30px);line-height:1.1}
+#manifesto .arte{order:1;flex:1;margin:12px -10px 0;transition:transform .35s}
+#manifesto a:hover .arte{transform:scale(1.05)}
+#manifesto .arte svg{display:block;width:100%;height:100%;position:absolute;inset:0}
+#manifesto .arte{position:relative;overflow:hidden}
+.nastro{order:2;position:relative;z-index:1;margin:0 -10px 14px;padding:9px 0 9px 10px;background:#fff;color:#16130f;border-block:2px solid #16130f;font:600 clamp(15px,1.15vw,22px)/1.2 var(--mono);white-space:nowrap;overflow:hidden}
+
+nav{position:sticky;top:0;z-index:5;display:flex;background:#16130f;color:#fff}
+#voci{position:relative;flex:1;display:flex;overflow-x:auto;scrollbar-width:none}
+#voci::-webkit-scrollbar{display:none}
+#voci a{flex:1 0 auto;padding:7px 12px 8px;text-decoration:none;font-size:17px;line-height:1.15;font-weight:700;text-align:center;min-height:50px}
+#voci small{display:block;font-size:13.5px;font-weight:500}
+#voci a[aria-current]{background:#fff;color:#16130f}
+#voci a:focus-visible,nav button:focus-visible{outline-offset:-4px}
+nav button{flex:none;width:52px;border:0;background:#16130f;color:#fff;cursor:pointer;display:grid;place-items:center}
+nav button:disabled{opacity:.3;cursor:default}
+nav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:3}
+
+.tappa{background:var(--bg);color:var(--ink)}
+.dentro{max-width:1500px;margin:auto;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,5vw,90px);padding:clamp(32px,5vw,84px) max(4vw,16px);align-items:center}
+.tappa .arte svg{display:block;width:100%;height:auto;max-height:min(82vh,900px)}
+.quando{display:flex;flex-wrap:wrap;gap:2px 14px;align-items:baseline;margin-bottom:10px}
+.quando span{margin-left:auto;font-size:.86em}
+h2{font:var(--tit);font-size:clamp(33px,3.7vw,64px);line-height:1.06;margin-bottom:.45em}
+.testo>p:not(.quando){max-width:62ch;margin-bottom:.7em}
+.prova{margin:1.1em 0;padding:clamp(14px,1.5vw,24px);background:var(--foglio);color:var(--fogliotx)}
+.prova>p{margin-bottom:.5em}
+.prova>:first-child{margin-top:0}
+.prova>:last-child{margin-bottom:0}
+.piccolo{font-size:.85em;margin-top:.7em}
+code{font-family:var(--mono);overflow-wrap:anywhere}
+.uscita{margin-top:.8em}.uscita span{display:block;font-size:.86em}.uscita code{font-weight:600;letter-spacing:.06em}
+.scorri{overflow-x:auto}
+.avanti{display:inline-flex;align-items:center;min-height:48px;margin-top:.4em;padding:6px 18px;border:2px solid currentColor;font-weight:700;text-decoration:none}
+.avanti:hover{background:var(--ink);color:var(--bg)}
+
+.colonne{display:flex;flex-wrap:wrap;gap:6px 3px}
+.colonne>span{display:grid;width:1.75em;text-align:center;font:500 .95em/1.45 var(--mono)}
+.colonne i,.colonne b,.colonne em{font-style:normal}
+.colonne em{color:var(--acc)}
+.colonne b{background:var(--fogliotx);color:var(--foglio)}
+.colonne .giro{width:2.5em}
+.colonne .giro i{font:500 .9em/1.6 var(--corpo)}
+.colonne .giro b{background:var(--acc);color:#fff}
+.lettere{border-collapse:collapse;font:600 1em/1 var(--mono)}
+.lettere td{width:2.1em;height:2.1em;text-align:center;padding:0;border:1px solid color-mix(in srgb,currentColor 35%,transparent)}
+.lettere .nulla{opacity:.62;font-weight:400}
+.lettere .aperta{background:var(--acc);color:var(--acctx,#fff)}
+
+.flusso{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.flusso li{position:relative;padding:8px 14px;border:2px solid currentColor}
+.flusso li+li::before{content:"";position:absolute;top:-12px;left:26px;height:10px;border-left:3px solid}
+.flusso b,.flusso code{display:block}
+.flusso .spia{margin-left:12%;border-style:dashed;color:#8f1717}
+
+.barre{display:flex;gap:2px;height:200px;margin-top:38px}
+.barre span{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center}
+.barre u{flex:1;width:100%;display:flex;align-items:flex-end;justify-content:center;text-decoration:none}
+.barre i{position:relative;width:100%;max-width:24px;background:#4fb3b8;border-radius:4px 4px 0 0;font-style:normal}
+.barre strong{position:absolute;bottom:100%;left:50%;transform:translateX(-50%)}
+.barre span:hover i{opacity:.75}
+.barre .max i{background:#f0c75e}
+.barre b,.barre strong{font:600 clamp(11px,.8em,18px)/1.5 var(--mono)}
+.barre b{flex:none}
+summary{cursor:pointer;margin-top:.7em;min-height:32px}
+
+/* Epoche */
+.definizione{--bg:#f2bd2c;--ink:#1d1712;--foglio:#fffdf6;--fogliotx:#1d1712;--acc:#8f1717;--tit:800 1em Alegreya,Georgia,serif}
+.scitala{--bg:#d9713c;--ink:#1a100b;--foglio:#f3dfb4;--fogliotx:#1a100b;--acc:#8a2f10;--tit:700 1em "GFS Neohellenic","Gill Sans",sans-serif}
+.cesare{--bg:#8e1f1c;--ink:#fff4e2;--foglio:#e9e0d2;--fogliotx:#57180f;--acc:#8e1f1c;--tit:700 1em Cinzel,"Trajan Pro",serif}
+.frequenze{--bg:#0f3d86;--ink:#fff;--foglio:#0a2358;--fogliotx:#fff;--acc:#f0c75e;--schema:dark;--sulforte:#0a2358;--tit:600 1em "Reem Kufi",Candara,sans-serif}
+.alberti{--bg:#f6f5f0;--ink:#1b1714;--foglio:#fffef9;--fogliotx:#1b1714;--acc:#b92a18;--tit:400 1em "IM Fell English",Georgia,serif}
+.alberti .prova{border:2px solid #1b1714;outline:1px solid #1b1714;outline-offset:3px}
+.vigenere{--bg:#a3c0c8;--ink:#14202a;--foglio:#f4f7f4;--fogliotx:#14202a;--acc:#a63423;--tit:italic 400 1em "IM Fell DW Pica",Georgia,serif}
+.griglia{--bg:#0f3a2e;--ink:#fbf1d6;--foglio:#f5efdd;--fogliotx:#142a22;--acc:#d6a648;--acctx:#142a22;--forte:#7d5410;--tit:400 1em "Abril Fatface","Bodoni MT",serif}
+.enigma{--bg:#565c4d;--ink:#fff;--foglio:#1c1e1b;--fogliotx:#f1eeda;--acc:#ffd75e;--schema:dark;--sulforte:#1c1e1b;--ritorno:#8fd0e0;--tit:700 1em "Stardos Stencil",Stencil,Impact,sans-serif}
+.enigma .colonne b{background:#ffe48a;color:#1c1e1b;border-radius:50%}
+.moderna{--bg:#030a05;--ink:#a6ffc0;--foglio:#071a0d;--fogliotx:#a6ffc0;--acc:#7dffa4;--schema:dark;--sulforte:#030a05;--ritorno:#8fe3ff;--tit:400 1em VT323,Consolas,monospace}
+section.moderna,.accanto.moderna{font-family:var(--mono);font-size:.92em}
+section.moderna h2{font-size:clamp(42px,4.8vw,82px);line-height:.95}
+.moderna .prova{border:1px solid #35c465}
+
+/* Laboratorio e schede accanto alle tappe */
+h3{font:var(--tit);font-size:clamp(25px,2.2vw,38px);line-height:1.12;margin:0 0 .45em;text-wrap:balance}
+.laboratorio{max-width:1500px;margin:auto;padding:0 max(4vw,16px) clamp(32px,5vw,84px)}
+.banco{padding:clamp(14px,2vw,32px);background:var(--foglio);color:var(--fogliotx);color-scheme:var(--schema,light);
+  --cr-accento:var(--forte,var(--acc));--cr-su-accento:var(--sulforte,#fff);--cr-raggio:0;--cr-font-lettere:var(--mono);
+  --ci-accento:var(--forte,var(--acc));--ci-accento-2:var(--ritorno,#12586a);--ci-su-accento:var(--sulforte,#fff);--ci-errore:var(--forte,var(--acc));--ci-raggio:0px;--ci-mono:var(--mono)}
+.accanto{background:color-mix(in srgb,var(--bg) 88%,var(--ink));color:var(--ink)}
+.schede{max-width:1500px;margin:auto;padding:clamp(28px,4vw,64px) max(4vw,16px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:clamp(32px,4vw,64px)}
+.larga{grid-column:1/-1}
+article>p:not(.quando),article>ul,article>ol,details>p{margin:0 0 .7em;max-width:68ch}
+.esempio{margin:1em 0;padding:14px 18px;background:var(--foglio);color:var(--fogliotx)}
+.esempio>*,details>*{margin:0 0 .6em}.esempio>:last-child{margin-bottom:0}
+pre{overflow-x:auto;font:500 .92em/1.45 var(--mono)}
+details{margin:.3em 0;max-width:68ch}
+summary{display:list-item;padding:.45em 0;min-height:44px;margin:0;font-weight:700}
+.scorri table:not(.lettere){border-collapse:collapse;font-variant-numeric:tabular-nums}.scorri th,.scorri table:not(.lettere) td{padding:5px 14px 5px 0;text-align:left;border-bottom:1px solid}
+.testo ul,.testo ol{margin:0 0 .7em}
+#indice{columns:3 300px;column-gap:40px;margin:0 0 1.6em;padding-left:1.6em}
+#indice li{break-inside:avoid;padding:5px 0}#indice span{display:block;font-size:.84em}
+footer h2{font:800 clamp(28px,2.6vw,42px)/1.1 Alegreya,Georgia,serif}
+
+footer{padding:clamp(24px,3vw,48px) max(4vw,16px);background:#16130f;color:#fff}
+footer p{max-width:75ch}footer p+p{margin-top:.6em}
+
+@media(max-width:1000px){
+  #manifesto b{font-size:16px}#manifesto a{padding-inline:7px}.nastro{margin-inline:-7px;padding-left:7px}#manifesto .arte{margin-inline:-7px}
+}
+@media(max-width:860px){
+  header,.dentro{grid-template-columns:minmax(0,1fr)}
+  #manifesto{grid-template-columns:none;height:auto}
+  #manifesto a{display:grid;grid-template-columns:minmax(0,1fr) min(38%,170px);grid-template-rows:auto auto auto;height:118px;padding:9px 0 0 16px;align-content:space-between}
+  #manifesto time{grid-area:1/1;font-size:16px;line-height:1.2}#manifesto b{grid-area:2/1;font-size:25px}
+  #manifesto .arte{grid-area:1/2/4/3;margin:-9px 0 0;height:118px}
+  .nastro{grid-area:3/1/4/3;margin:0 0 0 -16px;padding:5px 0 5px 16px;font-size:15px;border-bottom:0}
+  .dentro .arte svg{max-height:none;width:min(72vw,320px);margin:auto}
+  #voci a{flex:none}
+  .quando span{margin-left:0;flex-basis:100%}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}#manifesto .arte{transition:none}}
+
+/* Materiali dei laboratori */
+.alberti .banco{--cr-materiale:#ece7d8;--cr-materiale-scuro:#b92a18;--cr-su-materiale:#1b1714}
+.vigenere .banco{--cr-materiale:#dbe7e8;--cr-materiale-scuro:#2c5563;--cr-su-materiale:#14202a}
+.griglia .banco{--cr-materiale:#fff8e4;--cr-materiale-scuro:#8a5f1e;--cr-su-materiale:#142a22}
+.cesare .banco{--cr-materiale:#fbf5ea;--cr-materiale-scuro:#57180f;--cr-su-materiale:#57180f}
+.scitala .banco{--cr-materiale:#e6c88c;--cr-materiale-scuro:#4a2413}
+.moderna h3{font-size:clamp(32px,2.8vw,50px);line-height:1}

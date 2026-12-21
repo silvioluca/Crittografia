@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>Storia della crittografia</title>
+<meta name="description" content="Storia della crittografia dalla scitala alla crittografia post-quantistica: linea del tempo illustrata, schede con fonti e otto interattivi, fra cui Enigma e RSA.">
+<meta property="og:title" content="Storia della crittografia">
+<meta property="og:description" content="Linea del tempo illustrata con interattivi, dalla scitala a oggi.">
+<meta name="theme-color" content="#16130f">
+<link rel="icon" href="icona.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="font/font.css">
+<link rel="stylesheet" href="css/stile.css">
+</head>
+<body>
+<header id="inizio">
+  <div>
+    <h1>Storia della crittografia</h1>
+    <p>Dal bastone degli Spartani alle chiavi del telefono: nove tappe, ognuna con l’aspetto del suo tempo.</p>
+  </div>
+  <form id="modulo">
+    <label for="messaggio">Scrivi un messaggio e guardalo cambiare epoca</label>
+    <div><input id="messaggio" maxlength="36" autocomplete="off" spellcheck="false" value="La chiave è sotto il ponte"><button>Parti</button></div>
+    <small>Fino a 36 caratteri. Resta sul tuo dispositivo. <a href="#indice-titolo">Tutte le tappe</a></small>
+  </form>
+</header>
+<ol id="manifesto" aria-label="Linea del tempo"></ol>
+<nav aria-label="Tappe">
+  <button id="prima" type="button" aria-label="Tappa precedente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4 7 12l8 8"/></svg></button>
+  <div id="voci"></div>
+  <button id="dopo" type="button" aria-label="Tappa successiva"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 4 8 8-8 8"/></svg></button>
+</nav>
+<main id="tappe"></main>
+<footer>
+  <h2 id="indice-titolo">Tutte le tappe</h2>
+  <ol id="indice" aria-labelledby="indice-titolo"></ol>
+  <p>Alfabeto di 26 lettere, con a = 0. Cesare e Alberti usavano alfabeti più corti. Illustrazioni originali.</p>
+</footer>
+<script src="js/cifrari.js"></script>
+<script src="js/disegni.js"></script>
+<script src="js/marcatura.js"></script>
+<script src="js/testi.js"></script>
+<script src="js/tappe.js"></script>
+<script src="js/home.js"></script>
+<script src="js/interattivi/comune.js"></script>
+<script src="js/interattivi/scitala.js"></script>
+<script src="js/interattivi/cesare.js"></script>
+<script src="js/interattivi/frequenze.js"></script>
+<script src="js/interattivi/alberti.js"></script>
+<script src="js/interattivi/vigenere.js"></script>
+<script src="js/interattivi/griglia.js"></script>
+<script src="js/interattivi/enigma.js"></script>
+<script src="js/interattivi/rsa.js"></script>
+</body>
+</html>
